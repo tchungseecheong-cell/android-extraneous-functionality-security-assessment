@@ -1,0 +1,32 @@
+# Android
+*.apk
+*.aab
+.gradle/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Virtual machines
+*.ova
+*.ovf
+*.vmdk
